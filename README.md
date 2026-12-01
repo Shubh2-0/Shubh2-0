@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Java Backend Engineer • 3 Years • Microservices &amp; Event-Driven Architecture</b>
+  <b>Java Backend Engineer • 3+ Years • Microservices &amp; Event-Driven Architecture</b>
 </p>
 
 <p align="center">
@@ -58,6 +58,7 @@ My name is Shubham Bhati and I am a Java Backend Engineer specializing in Spring
     <li>💳 <b>Multi-Wallet Balance Migration:</b> Led migration of user records and multi-wallet balances (General, Food and NCMC) into the microservices architecture using chunked batch writes and checksum audits with <b>zero balance desync</b>.</li>
     <li>🚀 <b>UPI PPI &amp; Wallet Ledger:</b> Engineered Mobileware UPI PPI and M2P integrations with custom RSA crypto signing, 5 webhook callbacks, idempotency keys, database locking and a double-entry ledger with hold-then-settle processing.</li>
     <li>🛡️ <b>KYC Pipelines &amp; Security:</b> Built KYC verification pipelines (Aadhaar, PAN and Syntizen VKYC webhooks) using AES-256-GCM encryption and HMAC-SHA256 blind indexing for fast querying without exposing raw PII.</li>
+    <li>🔒 <b>Cache &amp; Concurrency Hardening:</b> Configured Redis Bloom filters to block cache penetration attacks, set up DLQ retry handlers on Kafka consumers and hardened webhook security guards against payload exposure.</li>
   </ul>
 </blockquote>
 
@@ -69,9 +70,9 @@ My name is Shubham Bhati and I am a Java Backend Engineer specializing in Spring
 <blockquote>
   <ul>
     <li>🏗️ <b>Scale:</b> Designed transformation orchestration engines for logistics iPaaS pipelines handling REST, SFTP and AS2 data protocols across <b>10+ client pipelines</b>.</li>
-    <li>🤖 <b>AI Automation:</b> Built OpenAI-powered pipeline for automated EDI/JSON validation — **reduced manual debugging by 30%**.</li>
+    <li>🤖 <b>AI Automation:</b> Built OpenAI-powered pipeline for automated EDI/JSON validation — <b>reduced manual debugging by 30%</b>.</li>
     <li>⚡ <b>Reliability:</b> Resolved <b>15+ high-priority production incidents</b> through system debugging and root-cause analysis.</li>
-    <li>📨 <b>Async Processing:</b> Leveraged AWS SQS and RabbitMQ for decoupling event-driven transaction processing at scale.</li>
+    <li>📨 <b>Async Processing:</b> Used AWS SQS and RabbitMQ to decouple event-driven transaction processing at scale.</li>
     <li>🔐 <b>Security:</b> Migrated microservices from Java 11 to Java 17 and integrated OAuth 2.0 JWT Spring Security.</li>
   </ul>
 </blockquote>
@@ -133,7 +134,7 @@ My name is Shubham Bhati and I am a Java Backend Engineer specializing in Spring
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=Shubh2-0&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=8" width="100%" style="max-width: 420px;" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Shubh2-0&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&border_radius=8" width="100%" style="max-width: 420px;" />
   <br><br>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shubh2-0&theme=tokyonight&hide_border=true&border_radius=8" width="100%" style="max-width: 420px;" />
 </p>
