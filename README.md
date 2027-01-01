@@ -72,7 +72,7 @@ My name is Shubham Bhati and I am a Java Backend Engineer specializing in Spring
     <li>🏗️ <b>Scale:</b> Designed transformation orchestration engines for logistics iPaaS pipelines handling REST, SFTP and AS2 data protocols across <b>10+ client pipelines</b>.</li>
     <li>🤖 <b>AI Automation:</b> Built OpenAI-powered pipeline for automated EDI/JSON validation — <b>reduced manual debugging by 30%</b>.</li>
     <li>⚡ <b>Reliability:</b> Resolved <b>15+ high-priority production incidents</b> through system debugging and root-cause analysis.</li>
-    <li>📨 <b>Async Processing:</b> Used AWS SQS and RabbitMQ to decouple event-driven transaction processing at scale.</li>
+    <li>📨 <b>Async Processing:</b> Used RabbitMQ to decouple event-driven transaction processing at scale.</li>
     <li>🔐 <b>Security:</b> Migrated microservices from Java 11 to Java 17 and integrated OAuth 2.0 JWT Spring Security.</li>
   </ul>
 </blockquote>
@@ -108,7 +108,7 @@ My name is Shubham Bhati and I am a Java Backend Engineer specializing in Spring
     <td style="border: none; padding: 12px 8px; line-height: 1.4;"><img src="./Images/kafka.png" width="48" height="48" alt="Kafka" /><br>Apache Kafka</td>
     <td style="border: none; padding: 12px 8px; line-height: 1.4;"><img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" /><br>Redis</td>
     <td style="border: none; padding: 12px 8px; line-height: 1.4;"><img src="./Images/rabbitmq.svg" width="48" height="48" alt="RabbitMQ" /><br>RabbitMQ</td>
-    <td style="border: none; padding: 12px 8px; line-height: 1.4;"><img src="./Images/aws.svg" width="48" height="48" alt="AWS SQS" /><br>AWS SQS</td>
+    <td style="border: none; padding: 12px 8px; line-height: 1.4;"><img src="./Images/aws.svg" width="48" height="48" alt="AWS" /><br>AWS</td>
     <td style="border: none; padding: 12px 8px; line-height: 1.4;"><img src="./Images/postgresql.svg" width="48" height="48" alt="PostgreSQL" /><br>PostgreSQL</td>
   </tr>
   <tr align="center" style="background: transparent; border: none;">
