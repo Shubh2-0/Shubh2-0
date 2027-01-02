@@ -47,18 +47,18 @@ My name is Shubham Bhati and I am a Java Backend Engineer specializing in Spring
 </p>
 
 <p>
-  🔷 <b>MobilePe — Java Spring Boot Developer</b><br>
+  🔷 <b>MobilePe — Java Backend Engineer (Spring Boot)</b><br>
   <sub>Fintech &amp; Payment Systems • Jun 2026 - Present • Noida, India</sub>
 </p>
 
 <blockquote>
   <ul>
-    <li>⚡ <b>Kafka Lag &amp; Latency:</b> Cut payment API latency by <b>35%</b> by offloading synchronous database writes from the Kafka listener thread, tuning consumer concurrency and connection pools to eliminate production backlogs.</li>
-    <li>🏗️ <b>Microservices Architecture:</b> Architected and delivered 3 core production microservices (<code>onboarding-service</code>, <code>payment-service</code> and <code>notification-service</code>) alongside the legacy monolith with backward-compatible endpoints.</li>
-    <li>💳 <b>Multi-Wallet Balance Migration:</b> Led migration of user records and multi-wallet balances (General, Food and NCMC) into the microservices architecture using chunked batch writes and checksum audits with <b>zero balance desync</b>.</li>
-    <li>🚀 <b>UPI PPI &amp; Wallet Ledger:</b> Engineered Mobileware UPI PPI and M2P integrations with custom RSA crypto signing, 5 webhook callbacks, idempotency keys, database locking and a double-entry ledger with hold-then-settle processing.</li>
-    <li>🛡️ <b>KYC Pipelines &amp; Security:</b> Built KYC verification pipelines (Aadhaar, PAN and Syntizen VKYC webhooks) using AES-256-GCM encryption and HMAC-SHA256 blind indexing for fast querying without exposing raw PII.</li>
-    <li>🔒 <b>Cache &amp; Concurrency Hardening:</b> Configured Redis Bloom filters to block cache penetration attacks, set up DLQ retry handlers on Kafka consumers and hardened webhook security guards against payload exposure.</li>
+    <li>💳 <b>UPI &amp; Wallet Flows:</b> Built UPI (registration, payments, mandates, disputes) and wallet (top-up, debit, transfer) flows in a Java 21 Spring Boot payment microservice, with pessimistic and optimistic locking and separate audit transactions.</li>
+    <li>📨 <b>Event-Driven Notifications:</b> Created a Kafka-driven notification microservice for partner webhooks and SMS, with retries and dead-letter topics and separate consumer groups for persistence and dispatch.</li>
+    <li>🤝 <b>Partner Integrations:</b> Integrated a UPI prepaid partner (payload encryption, checksum verification, idempotent handling across 5 callback APIs) and card and wallet processor APIs.</li>
+    <li>📥 <b>Webhooks &amp; Export:</b> Built inbound payment webhook ingestion (raw payload audit, duplicate checks, post-commit Kafka events) and async webhook export with keyset pagination and streaming Excel, 1M rows per file via S3.</li>
+    <li>🛡️ <b>KYC &amp; Security:</b> Integrated identity, PAN and video KYC vendors with webhooks; secured internal calls with per-service API keys, AES-GCM field encryption, PII log redaction and SSRF-safe webhook URLs.</li>
+    <li>✅ <b>Testing:</b> Wrote 750+ JUnit and Mockito tests across the payment and onboarding services.</li>
   </ul>
 </blockquote>
 
